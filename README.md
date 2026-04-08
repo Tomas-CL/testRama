@@ -47,6 +47,12 @@ git branch -d nombre-de-la-rama
 
 Si la rama ya ha sido fusionada, se eliminará fácilmente. Si no está fusionada, Git te advertirá y podrás eliminarla forzando con este comando:git branch -D nombre-de-la-rama
 
+5. Subir rama al GitHub
+Cambiate de rama a la que creaste, has un ``git add`` y un ``git commit -m ""`` y finalmente haz un push.
+```bash
+git push -u origin nombre-de-tu-rama
+```
+
 ### Errores frcuentes y como solucionarlos
 
 Estos son algunos problemas comunes y soluciones rápidas:
